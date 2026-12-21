@@ -39,8 +39,8 @@ R2=39 KΩ
 5.	Plot the graph & show the relationship between Input sine wave & Output
 
 
- **CIRCUIT DIAGRAM**
-<img width="1280" height="1255" alt="image" src="https://github.com/user-attachments/assets/f5c54169-2746-458a-b8d0-7fbd06b7d856" />
+ **CIRCUIT DIAGRAM**![Uploading image.png…]()
+
  **MODEL GRAPH:**
 <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/63eca4a2-b552-495e-b2a1-2c4cf200c142" />
 **LTSPICE SIMULATION AND WAVEFORM:**
